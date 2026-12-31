@@ -1,0 +1,11 @@
+astropy>=8.0
+astroquery>=0.4.12
+pyvo>=1.10
+pyerfa>=2.0
+numpy
+scipy
+matplotlib
+pandas
+requests
+gaiaxpy
+iers

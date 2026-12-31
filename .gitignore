@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# files downloaded or written by the scripts
+*.fits
+*.zip
+*.ecsv
+*.csv
+*.png
