@@ -4,19 +4,19 @@
 
 This repository contains the Python code of the book *The Cosmos in Code*, by Behrouz Safari. News and updates of the book are on the author's website: https://behrouzz.github.io/
 
-There is one folder for each chapter, and one script for each section of the chapter. In each script, the code blocks come in the same order as in the book, separated by `# %%` cell markers, so that editors such as VS Code and Spyder can run them one by one.
+There is one folder for each chapter, and one script for each code example of the book. The scripts are named after the section of the chapter and the number of the example in that section: for example, `04-distances-2.py` is the second example of the section on distances. When an example uses the results of earlier examples of the same section, their code is included at the top of the script, so that every script can be run on its own.
 
 | Folder | Chapter | Scripts |
 |---|---|---|
-| [`01-foundations`](01-foundations) | Foundations | 6 |
-| [`02-astropy-fundamentals`](02-astropy-fundamentals) | Astropy fundamentals | 6 |
-| [`03-catalogs-and-databases`](03-catalogs-and-databases) | Catalogs and databases | 6 |
-| [`04-gaia-dr4`](04-gaia-dr4) | Gaia DR4 | 3 |
-| [`05-sdss`](05-sdss) | The Sloan Digital Sky Survey | 4 |
-| [`06-earth-orientation`](06-earth-orientation) | Earth orientation parameters | 2 |
-| [`07-sofa`](07-sofa) | Standards of Fundamental Astronomy (SOFA) | 7 |
-| [`08-introduction-to-cosmology`](08-introduction-to-cosmology) | Introduction to cosmology | 5 |
-| [`09-cosmology-with-astropy`](09-cosmology-with-astropy) | Cosmology with Astropy | 8 |
+| [`01-foundations`](01-foundations) | Foundations | 13 |
+| [`02-astropy-fundamentals`](02-astropy-fundamentals) | Astropy fundamentals | 74 |
+| [`03-catalogs-and-databases`](03-catalogs-and-databases) | Catalogs and databases | 35 |
+| [`04-gaia-dr4`](04-gaia-dr4) | Gaia DR4 | 18 |
+| [`05-sdss`](05-sdss) | The Sloan Digital Sky Survey | 23 |
+| [`06-earth-orientation`](06-earth-orientation) | Earth orientation parameters | 11 |
+| [`07-sofa`](07-sofa) | Standards of Fundamental Astronomy (SOFA) | 56 |
+| [`08-introduction-to-cosmology`](08-introduction-to-cosmology) | Introduction to cosmology | 9 |
+| [`09-cosmology-with-astropy`](09-cosmology-with-astropy) | Cosmology with Astropy | 27 |
 
 ## Installation
 
