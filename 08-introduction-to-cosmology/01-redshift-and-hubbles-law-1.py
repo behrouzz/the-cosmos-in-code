@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-url = ('https://github.com/behrouzz/astrodatascience/raw/main/'
+url = ('https://github.com/behrouzz/the-cosmos-in-code/raw/main/'
        'data/hubble1929.csv')
 
 df = pd.read_csv(url)
